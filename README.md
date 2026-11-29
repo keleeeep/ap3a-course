@@ -22,6 +22,7 @@ Penjelasan tiap latihan ada di `README.md` di folder pertemuan.
 |---|---|
 | [P5](p05-array/) | Array 1, 2 dan 3 dimensi |
 | [P6](p06-pointer-file/) | Pointer dan operasi file |
+| [P7](p07-fungsi-rekursi/) | Fungsi, rekursi dan struct |
 
 ## Cara memakai
 
