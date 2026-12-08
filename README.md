@@ -1,6 +1,6 @@
 # Praktikum Algoritma & Pemrograman 3A
 
-[![cek](https://github.com/keleeeep/ap3a-praktikum/actions/workflows/cek.yml/badge.svg)](https://github.com/keleeeep/ap3a-praktikum/actions/workflows/cek.yml)
+[![cek](https://github.com/keleeeep/ap3a-practicum/actions/workflows/cek.yml/badge.svg)](https://github.com/keleeeep/ap3a-practicum/actions/workflows/cek.yml)
 
 Latihan praktikum Algoritma & Pemrograman 3A dalam bahasa C, dengan test otomatis untuk mengecek jawaban sendiri. Practice exercises in C for an undergraduate algorithms lab, with automatic tests.
 
@@ -29,8 +29,8 @@ Penjelasan tiap latihan ada di `README.md` di folder pertemuan.
 Butuh compiler C (`gcc` atau `clang`) dan shell. Di Windows, pakai WSL atau Git Bash.
 
 ```sh
-git clone https://github.com/keleeeep/ap3a-praktikum.git
-cd ap3a-praktikum
+git clone https://github.com/keleeeep/ap3a-practicum.git
+cd ap3a-practicum
 ./cek.sh p05-array      # cek satu pertemuan
 ./cek.sh                # cek semua pertemuan
 ```
