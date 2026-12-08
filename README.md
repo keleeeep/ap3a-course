@@ -1,49 +1,49 @@
-# Praktikum Algoritma & Pemrograman 3A
+# Algorithms & Programming 3A course exercises
 
-[![cek](https://github.com/keleeeep/ap3a-practicum/actions/workflows/cek.yml/badge.svg)](https://github.com/keleeeep/ap3a-practicum/actions/workflows/cek.yml)
+[![check](https://github.com/keleeeep/ap3a-course/actions/workflows/check.yml/badge.svg)](https://github.com/keleeeep/ap3a-course/actions/workflows/check.yml)
 
-Latihan praktikum Algoritma & Pemrograman 3A dalam bahasa C, dengan test otomatis untuk mengecek jawaban sendiri. Practice exercises in C for an undergraduate algorithms lab, with automatic tests.
+Practice exercises in C for the Algorithms & Programming 3A lab course, with automatic tests so you can check your own answers.
 
-## Jenis latihan
+## Types of exercises
 
-Setiap pertemuan punya folder sendiri dengan tiga jenis latihan:
+Each session has its own folder with three types of exercises:
 
-| Folder | Yang dikerjakan |
+| Folder | What you do |
 |---|---|
-| `kembangkan/` | Program sudah benar. Kembangkan ke versi yang lebih besar, misalnya array 1 dimensi menjadi 2 dan 3 dimensi. |
-| `lengkapi/` | Beberapa baris dihapus dan diganti `TODO`. Isi bagian yang kosong. |
-| `perbaiki/` | Program berjalan tetapi hasilnya salah. Temukan dan perbaiki bug-nya. |
+| `extend/` | The program is already correct. Extend it to a bigger version, for example a 1D array to 2D and 3D arrays. |
+| `complete/` | Some lines are removed and replaced with `TODO`. Fill in the missing parts. |
+| `fix/` | The program runs but the output is wrong. Find and fix the bugs. |
 
-Penjelasan tiap latihan ada di `README.md` di folder pertemuan.
+Each session folder has a `README.md` that explains its exercises.
 
-## Pertemuan
+## Sessions
 
-| Pertemuan | Topik |
+| Session | Topic |
 |---|---|
-| [P5](p05-array/) | Array 1, 2 dan 3 dimensi |
-| [P6](p06-pointer-file/) | Pointer dan operasi file |
-| [P7](p07-fungsi-rekursi/) | Fungsi, rekursi dan struct |
+| [P5](p05-array/) | 1D, 2D and 3D arrays |
+| [P6](p06-pointer-file/) | Pointers and file operations |
+| [P7](p07-functions-recursion/) | Functions, recursion and structs |
 
-## Cara memakai
+## How to use
 
-Butuh compiler C (`gcc` atau `clang`) dan shell. Di Windows, pakai WSL atau Git Bash.
+You need a C compiler (`gcc` or `clang`) and a shell. On Windows, use WSL or Git Bash.
 
 ```sh
-git clone https://github.com/keleeeep/ap3a-practicum.git
-cd ap3a-practicum
-./cek.sh p05-array      # cek satu pertemuan
-./cek.sh                # cek semua pertemuan
+git clone https://github.com/keleeeep/ap3a-course.git
+cd ap3a-course
+./check.sh p05-array      # check one session
+./check.sh                # check all sessions
 ```
 
-Untuk menjalankan satu program secara manual:
+To run one program by hand:
 
 ```sh
-cc -std=c99 -Wall p05-array/kembangkan/nilai1d.c -o nilai1d
-./nilai1d
+cc -std=c99 -Wall p05-array/extend/scores1d.c -o scores1d
+./scores1d
 ```
 
-## Cara kerja test
+## How the tests work
 
-Setiap test adalah sepasang file di `tests/`: `<program>.<n>.in` berisi input, dan `<program>.<n>.expect` berisi baris yang harus muncul di output. `cek.sh` mengompilasi program, menjalankannya dengan input itu di folder kosong, lalu memeriksa setiap baris. Teks prompt seperti `Bilangan ke-1:` boleh berbeda; yang dicek hanya baris hasil.
+Each test is a pair of files in `tests/`: `<program>.<n>.in` holds the input, and `<program>.<n>.expect` holds the lines that must appear in the output. `check.sh` compiles the program, runs it with that input in an empty folder, then checks each line. Prompt text such as `Number 1:` may differ; only the result lines are checked.
 
-Kunci jawaban tidak ada di repo ini.
+The answer key is not in this repo.

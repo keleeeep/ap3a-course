@@ -1,0 +1,9 @@
+name: check
+on: [push, pull_request]
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: All exercise code compiles
+        run: ./check.sh --compile
